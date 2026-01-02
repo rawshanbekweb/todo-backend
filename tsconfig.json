@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    "module": "nodenext",
+    "target": "esnext",
+
+    "strict": true,
+    "esModuleInterop": true,
+
+    "sourceMap": true,
+    "skipLibCheck": true,
+
+    "types": ["node"],
+    "resolveJsonModule": true,
+
+    "noUncheckedIndexedAccess": true,
+
+    "isolatedModules": true,
+    "moduleDetection": "force"
+  }
+}
